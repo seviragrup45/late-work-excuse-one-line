@@ -29,6 +29,8 @@ def validate(text):
         sys.exit("entry must be one line")
     if not 1 <= len(text) <= 160:
         sys.exit(f"entry length {len(text)} out of range 1-160")
+    if text != text.strip():
+        sys.exit("entry must not have leading or trailing space")
     return text
 
 
